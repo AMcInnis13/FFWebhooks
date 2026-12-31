@@ -3,7 +3,7 @@
     "league": 1792749233302,
     "transactions": 1797541446012
   },
-  "last_activity_ms": 1798618743510,
+  "last_activity_ms": 1798706489960,
   "posted_reminders": [
     "2026-09-03-thursday",
     "2026-09-06-sunday",
@@ -38,7 +38,6 @@
     16
   ],
   "seen_fingerprints": [
-    "2775fd004ecde2e6",
     "6da5f6f957359728",
     "58ed4dcf0543625d",
     "356f124394510b6a",
@@ -337,6 +336,7 @@
     "449e2314ffd6609c",
     "e914227f28471dbf",
     "21201d4837708e31",
-    "41767cac28508f46"
+    "41767cac28508f46",
+    "01ef496eca7dc8f8"
   ]
 }
